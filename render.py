@@ -271,7 +271,7 @@ def draw_masthead(page):
     serial = "No. 2026-339"
     page.text(SIZE - MARGIN - width(serial, "body", 11), 23, serial)
     page.line([(MARGIN, 37), (SIZE - MARGIN, 37)], INK, 0.8)
-    page.centered(MARGIN, SIZE - MARGIN, 42, "THE SATURDAY GLOBE", "masthead", 77)
+    page.centered(MARGIN, SIZE - MARGIN, 42, "THE SATURDAY ATLAS", "masthead", 77)
     page.rectangle((MARGIN, 106, SIZE - MARGIN, 131), INK)
     page.centered(
         MARGIN, SIZE - MARGIN, 109,
